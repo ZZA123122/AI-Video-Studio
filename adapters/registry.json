@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "adapters": [
+    {
+      "id": "subtitle_2byteasr",
+      "name": "2ByteASR Local Subtitle Engine",
+      "phase": 1,
+      "status": "active",
+      "envPathVar": "TWO_BYTE_ASR_DIR",
+      "entrypoint": "pipeline/subtitle_2byteasr.py",
+      "capabilities": ["srt_to_remotion_captions", "word_level_timestamps", "asr_bridge"]
+    },
+    {
+      "id": "minecraft_ui",
+      "name": "Minecraft 2D Pixel UI & Transitions (Remotion)",
+      "phase": 1,
+      "status": "active",
+      "entrypoint": "studio-web/src/components/minecraft",
+      "capabilities": ["McCraftingTable", "McAchievementToast", "McHotbarProgress", "McPixelWipe"]
+    },
+    {
+      "id": "ffmpeg_grade",
+      "name": "FFmpeg Color Lookdev, Timelapse & Mix",
+      "phase": 1,
+      "status": "active",
+      "entrypoint": "pipeline/lookdev_and_audit.py",
+      "capabilities": ["lookdev_4up_grid", "color_grade", "timelapse_60fps", "self_audit_sheet"]
+    },
+    {
+      "id": "qianwen_ai",
+      "name": "Qianwen Multimodal Skills (Vision / TTS / Image / Video)",
+      "phase": 1,
+      "status": "active",
+      "capabilities": ["qianwen-vision", "qianwen-audio-tts", "qianwen-image-generation", "qianwen-video-generation"]
+    },
+    {
+      "id": "blender_mcp",
+      "name": "BlenderMCP + Headless Blender 3D VFX",
+      "phase": 2,
+      "status": "planned",
+      "repo": "https://github.com/ahujasid/mcp-for-blender",
+      "capabilities": ["mc_3d_voxel_assembly", "clay_to_textured_turntable", "alpha_overlay_render"]
+    },
+    {
+      "id": "social_auto_upload",
+      "name": "Multi-Platform Publisher (Bilibili / Douyin / Xiaohongshu / YouTube)",
+      "phase": 3,
+      "status": "planned",
+      "repo": "https://github.com/dreammis/social-auto-upload",
+      "capabilities": ["bilibili_upload", "douyin_draft", "xiaohongshu_draft", "youtube_upload"]
+    }
+  ]
+}

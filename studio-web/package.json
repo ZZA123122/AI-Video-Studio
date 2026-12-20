@@ -1,0 +1,23 @@
+{
+  "name": "ai-video-studio-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:16x9": "remotion render src/index.ts Master16x9",
+    "render:9x16": "remotion render src/index.ts Master9x16"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.286",
+    "@remotion/cli": "4.0.286",
+    "@remotion/media-utils": "4.0.286",
+    "@remotion/transitions": "4.0.286",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.286"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}

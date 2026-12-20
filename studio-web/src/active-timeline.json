@@ -1,0 +1,168 @@
+{
+  "projectId": "demo-figurine",
+  "title": "AI 建模 + 3D 打印 + 手工上色手办诞生记（Demo）",
+  "fps": 30,
+  "publicBase": "projects/demo-figurine",
+  "activeLook": "studio_clean_warm",
+  "clips": [
+    {
+      "id": "clip_hook",
+      "label": "成品反差开场",
+      "src": "inbox/01_hook_showcase.mp4",
+      "durationSec": 3.5,
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 10
+      }
+    },
+    {
+      "id": "clip_model",
+      "label": "AI 建模",
+      "src": "inbox/02_ai_modeling.mp4",
+      "durationSec": 3.5,
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 10
+      }
+    },
+    {
+      "id": "clip_print",
+      "label": "3D 打印",
+      "src": "inbox/03_3d_printing.mp4",
+      "durationSec": 3.5,
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 10
+      }
+    },
+    {
+      "id": "clip_final",
+      "label": "手工上色与定妆",
+      "src": "inbox/04_painting_final.mp4",
+      "durationSec": 4.0,
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov_ach",
+      "plugin": "minecraft_ui",
+      "component": "McAchievementToast",
+      "startSec": 0.3,
+      "durationSec": 2.6,
+      "props": {
+        "title": "成就达成！",
+        "subtitle": "从提示词到实体手办"
+      }
+    },
+    {
+      "id": "ov_craft",
+      "plugin": "minecraft_ui",
+      "component": "McCraftingTable",
+      "startSec": 3.2,
+      "durationSec": 2.8,
+      "props": {
+        "inputs": [
+          "AI 建模",
+          "光敏树脂",
+          "手工漆面"
+        ],
+        "outputLabel": "定制手办 Lv.99"
+      }
+    },
+    {
+      "id": "ov_hud",
+      "plugin": "common",
+      "component": "ParamHud",
+      "startSec": 6.2,
+      "durationSec": 3.0,
+      "props": {
+        "badge": "STAGE 02 · SLA PRINT",
+        "headline": "光固化 3D 打印",
+        "metrics": [
+          "层高 0.03mm",
+          "耗时 14h20m"
+        ]
+      }
+    },
+    {
+      "id": "ov_hotbar",
+      "plugin": "minecraft_ui",
+      "component": "McHotbarProgress",
+      "startSec": 9.3,
+      "durationSec": 3.8,
+      "props": {
+        "activeIndex": 4
+      }
+    }
+  ],
+  "audio": {
+    "bgm": {
+      "src": "inbox/demo_bgm.wav",
+      "volume": 0.45,
+      "beatGridSec": [
+        0.534,
+        1.045,
+        1.533,
+        2.043,
+        2.531,
+        3.042,
+        3.529,
+        4.04,
+        4.528,
+        5.039,
+        5.526,
+        6.037,
+        6.525,
+        7.036,
+        7.523,
+        8.034,
+        8.545,
+        9.033,
+        9.543,
+        10.031,
+        10.542,
+        11.029,
+        11.54,
+        12.028,
+        12.539,
+        13.026,
+        13.537
+      ],
+      "bpm": 117.45
+    }
+  },
+  "captions": [
+    {
+      "text": "只用一句提示词，我做出了桌面上的实体手办！",
+      "startMs": 200,
+      "endMs": 2800,
+      "timestampMs": 200,
+      "confidence": 1.0
+    },
+    {
+      "text": "第一步：AI 建模生成高精度 3D 模型",
+      "startMs": 3100,
+      "endMs": 6000,
+      "timestampMs": 3100,
+      "confidence": 1.0
+    },
+    {
+      "text": "第二步：光固化 3D 打印 14 小时，拆支撑超解压",
+      "startMs": 6300,
+      "endMs": 9200,
+      "timestampMs": 6300,
+      "confidence": 1.0
+    },
+    {
+      "text": "第三步：打磨喷涂手工上色，最终成品质感拉满！",
+      "startMs": 9500,
+      "endMs": 12800,
+      "timestampMs": 9500,
+      "confidence": 1.0
+    }
+  ]
+}
